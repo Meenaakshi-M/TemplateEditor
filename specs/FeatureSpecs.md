@@ -33,28 +33,3 @@ So, every action such as Adding, deleting, re-ordering, copying questions and se
 ## Rollovers
 Rollover answer between questionnaire version after we do any additions is another thing that we want to make sure works.
 Rollover answer is an answer from prior year questionnaire that can populate into the next year’s questionnaire. Client Entries tend to be more prompted to rollover related bugs because of nested structure and multiple records. For example if the firms do any editing then the previous year’s answer might not map correctly
-
-Below are some screenshots relevant to the template editor feature
-
-![alt text](<Add Template.png>)
-
-![alt text](<Add Section.png>)
-
-![alt text](<Add Section Pop Up.png>)
-
-![alt text](<Section Type.png>)
-
-![alt text](<New Question Button.png>)
-
-![alt text](<Add Question Window.png>)
-
-![alt text](<Question Types.png>)
-
-![alt text](<Conditional Logic Ex1.png>)
-
-![alt text](<Conditional Logic Ex 1.1.png>)
-
-![alt text](<Conditional Logic Ex 2.png>)
-
-![alt text](<Client entry.png>)
-![alt text](<Client Entry - Enter Details.png>)
